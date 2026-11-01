@@ -13,6 +13,8 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.schemas import GenerationJobCreate, GenerationJobResponse
 from app.job_service import (
+import utils.transport
+import utils.session
     create_generation_job,
     process_generation_job
 )
